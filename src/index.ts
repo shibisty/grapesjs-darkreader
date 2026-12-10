@@ -48,12 +48,6 @@ export interface DarkReaderApi {
   addToggle(target?: any): any;
 }
 
-declare module 'grapesjs' {
-  interface Editor {
-    DarkReader?: DarkReaderApi;
-  }
-}
-
 function grapesjsDarkReader(editor: Editor, options: DarkReaderOptions = {}): void {
   const opts = resolveOptions(options);
   registerMessages(editor);
