@@ -1,6 +1,6 @@
 {
   "name": "grapesjs-darkreader",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "GrapesJS plugin: generated dark / light theme of the site with the Dark Reader engine — a theme toggle component, a \"Theme\" tab with the settings and a live preview in the canvas.",
   "type": "module",
   "main": "./dist/grapesjs-darkreader.umd.cjs",

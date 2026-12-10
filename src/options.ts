@@ -146,7 +146,7 @@ export function resolveOptions(o: DarkReaderOptions = {}): ResolvedOptions {
 
 export const PLUGIN_ID = 'grapesjs-darkreader';
 /** Version of this package (a test checks it against package.json). */
-export const VERSION = '0.1.0';
+export const VERSION = '0.1.1';
 
 export const META: PluginMeta = {
   id: PLUGIN_ID,
